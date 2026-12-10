@@ -19,14 +19,15 @@
 
 - 🎓 Second-Year B.Tech Computer Engineering Student.
 - 💻 Interested in Software Development.
-- ☕ Learning Java Full Stack Development.
+- ☕ Learning Java Programming and Java Full Stack Development.
 - 🧠 Practicing Data Structures & Algorithms using Java.
-- 🌱 Learning SQL and improving programming fundamentals.
-- 🚀 Focused on building projects and improving problem-solving skills.
+- 📚 Learning SQL.
+- 🚀 Improving my logical thinking and problem-solving skills.
+- 🎯 Focused on continuous learning and practical coding.
 
 ---
 
-## 💻 Tech Stack & Skills
+## 💻 Tech Stack & Programming Knowledge
 
 ### Programming Languages
 
@@ -34,11 +35,17 @@
 <img src="https://skillicons.dev/icons?i=java,cpp,python" />
 </p>
 
-### Web Development & Database
+- Java – Core Java Fundamentals
+- C++ – Programming Basics
+- Python – Programming Basics
+
+### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,mysql" />
+<img src="https://skillicons.dev/icons?i=mysql" />
 </p>
+
+- SQL – Currently Learning
 
 ### Tools & Platforms
 
@@ -59,19 +66,19 @@
 
 ---
 
-## 🚀 My Repositories
+## 🚀 My Projects & Practice Repositories
 
 ### ☕ Java Practice
 
 My Java learning journey, basic programs and SE Lab Assignments.
 
-[![Java Repository](https://img.shields.io/badge/View-Java--Practice-orange?style=for-the-badge&logo=java)](https://github.com/prasadchimkar/java-practice)
+[![Java Practice](https://img.shields.io/badge/VIEW-JAVA--PRACTICE-orange?style=for-the-badge&logo=github)](https://github.com/prasadchimkar/java-practice)
 
 ### ⚡ C++ Practice
 
 C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
-[![C++ Repository](https://img.shields.io/badge/View-C++%20Practice-blue?style=for-the-badge&logo=cplusplus)](https://github.com/prasadchimkar)
+[![C++ Practice](https://img.shields.io/badge/VIEW-C%2B%2B%20REPOSITORIES-blue?style=for-the-badge&logo=github)](https://github.com/prasadchimkar?tab=repositories)
 
 ---
 
@@ -79,9 +86,11 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="95%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true"/>
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="75%"/>
 
 </div>
 
@@ -99,11 +108,12 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 ## 🎯 My Goals
 
-- Become a skilled Software Developer.
-- Master Java and Spring Boot.
-- Improve DSA and problem-solving skills.
-- Build real-world Full Stack Projects.
-- Contribute to Open Source Projects.
+- Strengthen Core Java and C++ fundamentals.
+- Master Data Structures & Algorithms.
+- Learn Spring Boot and Full Stack Development.
+- Build real-world software projects.
+- Improve problem-solving skills.
+- Prepare for Software Developer opportunities.
 
 ---
 
@@ -113,7 +123,7 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/prasadchimkar)
 
-### 💡 Learn • Code • Build • Grow
+### 💡 Learn • Practice • Build • Grow
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,50:173B5E,100:F89820&height=100&section=footer" width="100%"/>
 
