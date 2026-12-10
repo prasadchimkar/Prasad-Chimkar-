@@ -82,15 +82,16 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="95%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="75%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="75%"/>
 
 </div>
 
@@ -104,7 +105,6 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 </div>
 
----
 
 ## 🎯 My Goals
 
