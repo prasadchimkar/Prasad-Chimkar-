@@ -101,10 +101,11 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" width="95%"/>
+<a href="https://github.com/prasadchimkar">
+<img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" width="95%" alt="GitHub Streak"/>
+</a>
 
 </div>
-
 
 ## 🎯 My Goals
 
