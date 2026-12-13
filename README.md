@@ -99,11 +99,9 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasadchimkar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://gitshine.com/graph?username=prasadchimkar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
 
 </div>
-
----
 
 ## 🔥 GitHub Streak
 
