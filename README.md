@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,50:173B5E,100:F89820&height=230&text=PRASAD%20CHIMKAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18" width="100%"/>
@@ -82,7 +81,6 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -97,6 +95,16 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 ---
 
+## 📈 GitHub Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasadchimkar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+
+</div>
+
+---
+
 ## 🔥 GitHub Streak
 
 <div align="center">
@@ -106,6 +114,8 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 </a>
 
 </div>
+
+---
 
 ## 🎯 My Goals
 
