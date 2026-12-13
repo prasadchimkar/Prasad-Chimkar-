@@ -95,11 +95,11 @@ C++ Basics, OOP Lab Practicals and FDS Lab Practicals.
 
 ---
 
-## 📈 GitHub Contribution Graph
+## 🟩 GitHub Contribution Calendar
 
 <div align="center">
 
-<img src="https://gitshine.com/graph?username=prasadchimkar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://ghchart.rshah.org/prasadchimkar" alt="Prasad's GitHub Contribution Calendar" width="100%"/>
 
 </div>
 
